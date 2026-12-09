@@ -7,7 +7,7 @@ export default function MapSection() {
   const theme = useSelector((store: RootState) => store.global.theme);
   return (
     <div
-      className={`${styles.wrapper} ${theme === "dark" ? "darkWrapper" : ""}`}
+      className={`${styles.wrapper} ${theme === "dark" ? "darkWrapper" : "lightWrapper"}`}
     >
       <div className="h-24 ps-3">
         <h2 className="mt-8 font-bold">Find Us:</h2>

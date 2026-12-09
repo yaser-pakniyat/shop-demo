@@ -1,7 +1,7 @@
 @reference "tailwindcss";
 
 .wrapper {
-  @apply col-span-2 bg-gray-50 text-gray-700 transition duration-1000 ease-linear md:col-span-1;
+  @apply col-span-2 transition duration-1000 ease-linear md:col-span-1;
 }
 
 .map {
