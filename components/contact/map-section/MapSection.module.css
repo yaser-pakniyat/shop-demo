@@ -5,7 +5,7 @@
 }
 
 .map {
-  @apply grid h-[590px] w-full gap-x-2 rounded-3xl bg-sky-300 p-4 transition duration-1000 ease-linear sm:grid-cols-1;
+  @apply grid h-[590px] w-full gap-x-2 rounded-3xl p-4 transition duration-1000 ease-linear sm:grid-cols-1;
 }
 
 .iframe {
