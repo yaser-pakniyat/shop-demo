@@ -13,7 +13,7 @@
 }
 
 .list {
-  @apply h-12 w-full text-xl hover:bg-blue-950;
+  @apply h-12 w-full text-xl hover:bg-blue-950 hover:text-white;
 }
 
 .link {
